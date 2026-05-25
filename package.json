@@ -2,7 +2,13 @@
   "name": "fresh-project",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "demo":"npx playwright test tests/demo/mytest.spec.ts --headed",
+    "demoFirefox":"npx playwright test tests/demo/mytest.spec.ts --project=firefox --headed",
+    "login":"npx playwright test tests/functional/login.spec.ts --headed",
+    "loginChrome":"npx playwright test tests/functional/login.spec.ts --project=chromium --headed"
+
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
